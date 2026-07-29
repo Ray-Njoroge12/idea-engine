@@ -1,0 +1,22 @@
+{
+  "name": "idea-engine",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "server": "node --env-file=.env server/index.mjs",
+    "web": "vite",
+    "dev": "concurrently -n server,web -c blue,green \"npm:server\" \"npm:web\"",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "lucide-react": "^0.400.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0",
+    "@vitejs/plugin-react": "^4.3.0",
+    "concurrently": "^8.2.2"
+  }
+}
